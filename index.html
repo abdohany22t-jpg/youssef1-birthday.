@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عيد ميلاد سعيد يا يوسف</title>
+<meta name="claude:search" content="صفحة تهنئة بعيد ميلاد يوسف بستايل أزرق. فيها تورتة بشموع تنطفئ بالضغط، وظرف يفتح رسالة تهنئة، ونجوم وبلالين متحركة.">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--main:#1f7ae0;--deep:#0f2a52;--sky:#dcedff;--lilac:#d8f3f1;--gold:#f4b740}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Tajawal,sans-serif;color:var(--deep);background:linear-gradient(160deg,#f4f9ff,var(--sky),var(--lilac),#eef6ff);background-size:300% 300%;animation:bg 14s ease infinite;text-align:center;overflow-x:hidden}
+@keyframes bg{50%{background-position:100% 100%}}
+section{min-height:80vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 20px;position:relative;z-index:1}
+h1,h2{font-family:'Aref Ruqaa',serif;line-height:1.6}
+button{font:700 1.05rem Tajawal,sans-serif;color:#fff;background:var(--main);border:0;border-radius:99px;padding:13px 30px;cursor:pointer;box-shadow:0 8px 20px #1f7ae055;margin-top:22px}
+button:active{transform:scale(.95)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.fly{position:fixed;bottom:-80px;pointer-events:none;z-index:0;animation:up linear infinite;opacity:.75}
+@keyframes up{to{transform:translateY(-120vh) rotate(40deg)}}
+.crown{font-size:3.5rem;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px) rotate(8deg)}}
+h1{font-size:clamp(2.2rem,9vw,4.5rem)}
+.name{display:block;font-size:clamp(4rem,22vw,9rem);color:var(--main);text-shadow:0 4px 0 #fff,0 10px 30px #1f7ae066;animation:beat 1.8s ease-in-out infinite}
+@keyframes beat{15%{transform:scale(1.08)}30%{transform:scale(1)}}
+</style>
+<section>
+  <div class="crown">🏆</div>
+  <h1>كل سنة وإنت طيب<span class="name">يوسف</span></h1>
+  <p>⭐ النهارده يوم البطل ⭐</p>
+  <button id="go">يلا نحتفل 🚀</button>
+</section>
+
+<style>
+.cake{position:relative;width:240px;margin-top:80px}
+.tier{margin:0 auto;border-radius:18px 18px 8px 8px;position:relative;height:66px}
+.t1{width:150px;background:#a9d2ff}.t2{width:200px;background:#62a8f5}.t3{width:240px;background:var(--main)}
+.tier::before{content:"";position:absolute;inset:0 0 auto;height:28px;border-radius:18px 18px 0 0;background:radial-gradient(circle at 12px 16px,#fff 11px,transparent 12px) 0 0/25px 28px repeat-x,linear-gradient(#fff 16px,transparent 16px)}
+.candles{position:absolute;bottom:100%;left:0;right:0;display:flex;justify-content:center;gap:26px}
+.candle{width:10px;height:44px;border-radius:4px;background:repeating-linear-gradient(45deg,#fff 0 6px,var(--gold) 6px 12px);position:relative}
+.flame{position:absolute;bottom:100%;left:-3px;width:16px;height:24px;border-radius:50% 50% 45% 45%/65% 65% 35% 35%;background:radial-gradient(circle at 50% 70%,#fff6b0,#ffb020 60%,#ff6a3d);box-shadow:0 0 18px 6px #ffc85088;animation:flick .25s infinite alternate}
+@keyframes flick{to{transform:scale(.88,1.1) rotate(4deg)}}
+.out .flame{display:none}
+</style>
+<section id="cakeSec">
+  <h2>اتمنى أمنية ✨</h2>
+  <div class="cake" id="cake">
+    <div class="candles"><i class="candle"><b class="flame"></b></i><i class="candle"><b class="flame"></b></i><i class="candle"><b class="flame"></b></i></div>
+    <div class="tier t1"></div><div class="tier t2"></div><div class="tier t3"></div>
+  </div>
+  <button id="blow">طفي الشمع 🌬️</button>
+  <p id="wish" aria-live="polite" style="margin-top:14px;min-height:1.5em"></p>
+</section>
+
+<style>
+.card{background:#fff;border-radius:28px;border:3px dashed #a9d2ff;padding:28px 22px;max-width:460px;line-height:2.1;font-size:1.1rem;box-shadow:0 20px 50px #1f7ae033;margin-top:22px;display:none}
+.card.open{display:block;animation:pop .7s cubic-bezier(.2,1.5,.4,1)}
+@keyframes pop{from{transform:scale(.3) rotate(-8deg);opacity:0}}
+.env{font-size:6rem;background:none;box-shadow:none;padding:0;animation:bob 2s ease-in-out infinite}
+</style>
+<section>
+  <h2>ليك رسالة 💌</h2>
+  <button class="env" id="env" aria-label="افتح الرسالة">💌</button>
+  <div class="card" id="card">
+    <h2>يا يوسف يا بطل 🌟</h2>
+    <p>كل سنة وإنت منور الدنيا بضحكتك. يارب سنتك الجديدة تكون مليانة فرحة ونجاح، وكل حلم في دماغك يتحقق. خليك دايماً جدع ومبسوط.</p>
+    <p>عيد ميلاد سعيد 🎂💙</p>
+  </div>
+</section>
+
+<script>
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const R=Math.random,pick=a=>a[R()*a.length|0];
+if(!calm)for(let i=0;i<22;i++){const s=document.createElement('span');s.className='fly';s.textContent=pick(['⭐','🎈','🚀','✨','⚽','🎮']);s.style.cssText=`left:${R()*95}%;font-size:${18+R()*26}px;animation-duration:${8+R()*10}s;animation-delay:-${R()*15}s`;document.body.append(s)}
+function burst(){if(calm)return;for(let i=0;i<110;i++){const c=document.createElement('i');c.style.cssText=`position:fixed;top:-12px;left:${R()*100}%;width:${6+R()*7}px;height:${10+R()*8}px;border-radius:${pick(['50%','2px'])};background:${pick(['#1f7ae0','#a9d2ff','#f4b740','#2ec4b6','#fff'])};pointer-events:none;z-index:9`;document.body.append(c);c.animate([{transform:'none'},{transform:`translate(${R()*160-80}px,110vh) rotate(${R()*900}deg)`}],{duration:2200+R()*2000,delay:R()*500,fill:'forwards'}).onfinish=()=>c.remove()}}
+const $=id=>document.getElementById(id);
+$('go').onclick=()=>{burst();$('cakeSec').scrollIntoView({behavior:'smooth'})};
+$('blow').onclick=()=>{const out=$('cake').classList.toggle('out');$('blow').textContent=out?'ولعي الشمع تاني 🕯️':'طفي الشمع 🌬️';$('wish').textContent=out?'يارب أمنيتك تتحقق 💫':'';if(out)burst()};
+$('env').onclick=()=>{$('card').classList.add('open');$('env').style.display='none';burst()};
+addEventListener('pointerdown',e=>{if(calm)return;const h=document.createElement('span');h.textContent='⭐';h.style.cssText=`position:fixed;left:${e.clientX-10}px;top:${e.clientY-10}px;pointer-events:none;z-index:9`;document.body.append(h);h.animate([{opacity:1},{transform:'translateY(-60px) scale(2)',opacity:0}],800).onfinish=()=>h.remove()});
+burst();
+</script>
+</body>
+</html>
